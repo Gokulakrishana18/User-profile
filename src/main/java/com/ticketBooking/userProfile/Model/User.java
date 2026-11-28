@@ -3,14 +3,11 @@ package com.ticketBooking.userProfile.Model;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotEmpty;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
-@Data
+
 @Setter
-@AllArgsConstructor
+@Getter
 @NoArgsConstructor
 @Entity
 @Table(name = "User_profile")
@@ -29,7 +26,9 @@ public class User {
     @Email(message = "Please provide proper mail")
     private String email;
 
-//    @Column(name = "User_password")
-//    private String password;
+    private String password;
+
+    @Column(name="status")
+    private boolean IsStatus;
 
 }
